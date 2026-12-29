@@ -1,5 +1,5 @@
 version = 1
-revision = 3
+revision = 5
 requires-python = ">=3.12, <3.14"
 
 [[package]]
@@ -139,31 +139,33 @@ wheels = [
 [[package]]
 name = "arkhai-core"
 version = "0.2.0"
-source = { registry = "../../.dist" }
+source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "pydantic" },
 ]
+sdist = { url = "https://files.pythonhosted.org/packages/aa/c6/f3272ba8e50b8c750f9ebd6eeb0ad5ed9d0016cb9799e0c5a9b750a729af/arkhai_core-0.2.0.tar.gz", hash = "sha256:32a83e4fd39e2922b59d3daa09dfa5ff26fd96c8fad7861dadeb9d1f6625b181", size = 678596, upload-time = "2026-07-23T19:38:05.621Z" }
 wheels = [
-    { path = "arkhai_core-0.2.0-py3-none-any.whl" },
+    { url = "https://files.pythonhosted.org/packages/66/44/c6c622d1c83e75a8dc2b754756c5a9fe04caedd161681c47188a69bf6183/arkhai_core-0.2.0-py3-none-any.whl", hash = "sha256:ad0aec5a3c0eac378f4472d97f43f2c7d6ee7023d049075d5bbcb1aebc2e9d1a", size = 15331, upload-time = "2026-07-23T19:38:04.316Z" },
 ]
 
 [[package]]
 name = "arkhai-core-registry-client"
 version = "0.11.0"
-source = { registry = "../../.dist" }
+source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "arkhai-core" },
     { name = "arkhai-kit-identity" },
     { name = "httpx" },
 ]
+sdist = { url = "https://files.pythonhosted.org/packages/5d/ab/a183897f1ca4865adf31bf0fe735865c1f54b8c2a141f585f7552e75c9ad/arkhai_core_registry_client-0.11.0.tar.gz", hash = "sha256:e353cfbf14d80f3aac33394bcdb7c9cefea01c08b2924409e285ab62e044ea6b", size = 84372, upload-time = "2026-08-15T18:15:17.871Z" }
 wheels = [
-    { path = "arkhai_core_registry_client-0.11.0-py3-none-any.whl" },
+    { url = "https://files.pythonhosted.org/packages/10/d2/8481e83e9de169366f965c9d1994a301fc03287063f97cc1c8571bf4137a/arkhai_core_registry_client-0.11.0-py3-none-any.whl", hash = "sha256:03cc3fe26a300965e3624ddeaf09ad05fe9bd63c08e047e360e3910dc5f7df55", size = 14053, upload-time = "2026-08-15T18:15:16.912Z" },
 ]
 
 [[package]]
 name = "arkhai-core-storefront"
 version = "0.3.0"
-source = { registry = "../../.dist" }
+source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "arkhai-core" },
     { name = "arkhai-core-registry-client" },
@@ -173,42 +175,45 @@ dependencies = [
     { name = "httpx" },
     { name = "pydantic" },
 ]
+sdist = { url = "https://files.pythonhosted.org/packages/1f/63/ab13b7346b64e36a3830eff333c80aa45b4da5694569e3297a4e1bb7d6e0/arkhai_core_storefront-0.3.0.tar.gz", hash = "sha256:5d4dcc4d54e485badfbe1c6ab9e75235fd940b2790ed8b06e84e3fc4628f5665", size = 183811, upload-time = "2026-08-15T18:15:14.7Z" }
 wheels = [
-    { path = "arkhai_core_storefront-0.3.0-py3-none-any.whl" },
+    { url = "https://files.pythonhosted.org/packages/95/e6/9435338b83ef25b5ac94bf03db4535d70e9aabe17f54c39b90a4fd9c3021/arkhai_core_storefront-0.3.0-py3-none-any.whl", hash = "sha256:e837102e69a0ebd3350352cb4810e6997568b1d1f0a6e2f49e6f271e2fd6178e", size = 114009, upload-time = "2026-08-15T18:15:13.474Z" },
 ]
 
 [[package]]
 name = "arkhai-kit-alkahest"
 version = "0.2.1"
-source = { registry = "../../.dist" }
+source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "alkahest-py" },
     { name = "arkhai-kit-settlement-runtime" },
     { name = "pydantic" },
     { name = "web3" },
 ]
+sdist = { url = "https://files.pythonhosted.org/packages/46/28/6c9c3722e302b93ea0cb350ac93f3d3cdcb361a6b32f3c5f993b62b3b918/arkhai_kit_alkahest-0.2.1.tar.gz", hash = "sha256:2e1ea20c40334b6279e6e7c7d7e0b92e0267e7292306353924ec5ced15a7da03", size = 188508, upload-time = "2026-08-26T10:27:43.508Z" }
 wheels = [
-    { path = "arkhai_kit_alkahest-0.2.1-py3-none-any.whl" },
+    { url = "https://files.pythonhosted.org/packages/46/9b/0d6550d5aadd1e7676e56246dd2137d945fe1993d82d5cb487eed696ab9f/arkhai_kit_alkahest-0.2.1-py3-none-any.whl", hash = "sha256:45021f504277331b6105b09e42963911665592d518327d0d9e2714b62bf06e6e", size = 54956, upload-time = "2026-08-26T10:27:42.225Z" },
 ]
 
 [[package]]
 name = "arkhai-kit-config"
 version = "0.1.2"
-source = { registry = "../../.dist" }
+source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "arkhai-kit-settlement-runtime" },
     { name = "eth-account" },
     { name = "pydantic" },
     { name = "tomlkit" },
 ]
+sdist = { url = "https://files.pythonhosted.org/packages/a2/c2/c6fcbce9b1fa1a7dc360e7b55819e689794c8e46de9c20774b93f7a5583f/arkhai_kit_config-0.1.2.tar.gz", hash = "sha256:5331a43e16bbfde3f3c87014f0f4407ef05bc213c285c9295dc653659ee887b4", size = 97278, upload-time = "2026-08-26T10:27:40.551Z" }
 wheels = [
-    { path = "arkhai_kit_config-0.1.2-py3-none-any.whl" },
+    { url = "https://files.pythonhosted.org/packages/57/ec/733c634c5e3e2039e0e16cdde69cde7e9534267744ed6e27e03eb9eda499/arkhai_kit_config-0.1.2-py3-none-any.whl", hash = "sha256:00638e60fef3ab244500690da20ca95814345d849a21e17493c166ce43449000", size = 25494, upload-time = "2026-08-26T10:27:39.486Z" },
 ]
 
 [[package]]
 name = "arkhai-kit-identity"
 version = "0.3.0"
-source = { registry = "../../.dist" }
+source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "cryptography" },
     { name = "eth-account" },
@@ -216,34 +221,36 @@ dependencies = [
     { name = "pydantic" },
     { name = "rfc8785" },
 ]
+sdist = { url = "https://files.pythonhosted.org/packages/22/6c/ddd7fed8d0390e4e837cc2f32748a724d5139d1dffa53f69e75d27b0c37e/arkhai_kit_identity-0.3.0.tar.gz", hash = "sha256:e6ef92c3c9d1bc1590b26305f391eb30b5c154f35f164c6e8d80f8d40feaa4d8", size = 93024, upload-time = "2026-08-15T18:14:50.534Z" }
 wheels = [
-    { path = "arkhai_kit_identity-0.3.0-py3-none-any.whl" },
+    { url = "https://files.pythonhosted.org/packages/32/a0/37a82e5e807aa6c13a398680cfdd1cefeb17d8f5b2a16bf5e00570163ece/arkhai_kit_identity-0.3.0-py3-none-any.whl", hash = "sha256:ba395cc11e544c1d6c80069b9acac479ac75af2bd277d81af3a891cdc73af0df", size = 24206, upload-time = "2026-08-15T18:14:49.453Z" },
 ]
 
 [[package]]
 name = "arkhai-kit-policy"
 version = "0.1.1"
-source = { registry = "../../.dist" }
+source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "arkhai-kit-identity" },
     { name = "pydantic" },
     { name = "typer" },
 ]
+sdist = { url = "https://files.pythonhosted.org/packages/2e/5d/ff9cbc40c8a58bd0b6844006b23906ea7013d8c17e5aba133edfda688eb0/arkhai_kit_policy-0.1.1.tar.gz", hash = "sha256:4bbcb088d8e9c195ca53a8f2a5270ff96ea18d9bd71dbb6a47fa747844ca5484", size = 134254, upload-time = "2026-06-16T05:42:58.239Z" }
 wheels = [
-    { path = "arkhai_kit_policy-0.1.1-py3-none-any.whl" },
+    { url = "https://files.pythonhosted.org/packages/25/ec/cbb54706abc1cba3b175462689d3ed9960ae0b62a25771273998f2420823/arkhai_kit_policy-0.1.1-py3-none-any.whl", hash = "sha256:7b4a9ab5b5ee6392e8c495dcb6b4b0a04db0fe33d9de857e0dd9cbacd3a7c27c", size = 24374, upload-time = "2026-06-16T05:42:57.137Z" },
 ]
 
 [[package]]
 name = "arkhai-kit-settlement-runtime"
 version = "0.1.2"
-source = { registry = "../../.dist" }
+source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "arkhai-core" },
     { name = "arkhai-kit-identity" },
     { name = "pydantic" },
 ]
+sdist = { url = "https://files.pythonhosted.org/packages/96/05/c1a5f07b511fe3140e1a351114e3340b105f9ed39de8e54e613801e292ed/arkhai_kit_settlement_runtime-0.1.2.tar.gz", hash = "sha256:feb4efbc0cff51472ddb1e716ebaa20a07cb71a9b4b18c734d74b5f2b4563257", size = 118050, upload-time = "2026-08-26T12:14:10.566Z" }
 wheels = [
-    { path = "arkhai_kit_settlement_runtime-0.1.2-py3-none-any.whl" },
+    { url = "https://files.pythonhosted.org/packages/8a/59/4b7c1459ccb83174b7c167192ffa1efd2f763a854dfd3af905ae0715d3f7/arkhai_kit_settlement_runtime-0.1.2-py3-none-any.whl", hash = "sha256:130dc8f37f10b63cab034a821152f2b8da066c5da89be001452a60f1c2080818", size = 43891, upload-time = "2026-08-26T12:14:09.244Z" },
 ]
 
 [[package]]
@@ -1442,11 +1449,11 @@ wheels = [
 
 [[package]]
 name = "urllib3"
-version = "2.7.0"
+version = "2.8.0"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/53/0c/06f8b233b8fd13b9e5ee11424ef85419ba0d8ba0b3138bf360be2ff56953/urllib3-2.7.0.tar.gz", hash = "sha256:231e0ec3b63ceb14667c67be60f2f2c40a518cb38b03af60abc813da26505f4c", size = 433602, upload-time = "2026-05-07T16:13:18.596Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/e3/05/b17359e1cefb4f909b5e40b1b90a496d987258916dbbf88e842c729f510e/urllib3-2.8.0.tar.gz", hash = "sha256:63bf2ead4c879426ebf22ef2a781eeb4aa3b4ae798a0435506f8687fd5bb9b63", size = 458972, upload-time = "2026-09-15T19:29:36.253Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/7f/3e/5db95bcf282c52709639744ca2a8b149baccf648e39c8cc87553df9eae0c/urllib3-2.7.0-py3-none-any.whl", hash = "sha256:9fb4c81ebbb1ce9531cce37674bbc6f1360472bc18ca9a553ede278ef7276897", size = 131087, upload-time = "2026-05-07T16:13:17.151Z" },
+    { url = "https://files.pythonhosted.org/packages/92/9d/c4e665119135114480843e7ab388fa94d8480650450e6f8e26b70d323a4c/urllib3-2.8.0-py3-none-any.whl", hash = "sha256:0cf3cae568d36aa9576b28dfb35f11328f1cb974ca7647d9475ebb86c75ac6e3", size = 135717, upload-time = "2026-09-15T19:29:34.577Z" },
 ]
 
 [[package]]
