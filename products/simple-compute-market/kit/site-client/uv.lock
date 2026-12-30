@@ -1,5 +1,5 @@
 version = 1
-revision = 3
+revision = 5
 requires-python = ">=3.12"
 
 [[package]]
@@ -27,7 +27,7 @@ wheels = [
 [[package]]
 name = "arkhai-kit-identity"
 version = "0.3.0"
-source = { registry = "../../.dist" }
+source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "cryptography" },
     { name = "eth-account" },
@@ -35,8 +35,9 @@ dependencies = [
     { name = "pydantic" },
     { name = "rfc8785" },
 ]
+sdist = { url = "https://files.pythonhosted.org/packages/22/6c/ddd7fed8d0390e4e837cc2f32748a724d5139d1dffa53f69e75d27b0c37e/arkhai_kit_identity-0.3.0.tar.gz", hash = "sha256:e6ef92c3c9d1bc1590b26305f391eb30b5c154f35f164c6e8d80f8d40feaa4d8", size = 93024, upload-time = "2026-08-15T18:14:50.534Z" }
 wheels = [
-    { path = "arkhai_kit_identity-0.3.0-py3-none-any.whl" },
+    { url = "https://files.pythonhosted.org/packages/32/a0/37a82e5e807aa6c13a398680cfdd1cefeb17d8f5b2a16bf5e00570163ece/arkhai_kit_identity-0.3.0-py3-none-any.whl", hash = "sha256:ba395cc11e544c1d6c80069b9acac479ac75af2bd277d81af3a891cdc73af0df", size = 24206, upload-time = "2026-08-15T18:14:49.453Z" },
 ]
 
 [[package]]
@@ -130,11 +131,11 @@ wheels = [
 
 [[package]]
 name = "certifi"
-version = "2026.7.22"
+version = "2026.10.18"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/a3/c2/24167ea9858356b47a87a50d39908bfdb72ceeefe0041586e704e5376b3a/certifi-2026.7.22.tar.gz", hash = "sha256:741e2c3b351ddf169a738da9f2c048608ff7f2c5cc02f1ebc6b118bb090d5d55", size = 138112, upload-time = "2026-07-22T03:35:12.644Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/7e/eb/a2aa1ac3ea30dd3f30ca57f40232138b6b0040719316ecb85daf61167771/certifi-2026.10.18.tar.gz", hash = "sha256:b9995d97b64d0431a5af837d8ca8cd6238104d1f319f04bd93ea43124d6c861e", size = 135227, upload-time = "2026-10-18T16:21:07.655Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/0b/a7/71ac2cff56fec219ed242bb11b8efb69fcc4bec75db06fb7bfe35de520e6/certifi-2026.7.22-py3-none-any.whl", hash = "sha256:62f22742b58a1a33014a2b6b706588a8d7e2a88ae7bd1a6ebe8c992928483775", size = 136983, upload-time = "2026-07-22T03:35:11.276Z" },
+    { url = "https://files.pythonhosted.org/packages/08/ba/95dd616042484f7c83a06974388b37b837732740ee70bc5dc715b5fcd55a/certifi-2026.10.18-py3-none-any.whl", hash = "sha256:73191c47aaa79da394e8fee2dbc2ec827432cab56311122c9e47abf79e390f62", size = 134093, upload-time = "2026-10-18T16:21:06.276Z" },
 ]
 
 [[package]]
